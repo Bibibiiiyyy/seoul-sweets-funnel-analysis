@@ -47,5 +47,11 @@ This project analyzes customer behavior in the Seoul Sweets online store to iden
 ## Conclusion
 The checkout and payment stages should be prioritized for further evaluation. Additional data is needed because this analysis covers only 10 users on the first day.
 
+
+## Project Files
+
+- [Analysis Presentation (PDF)](Seoul-Sweets-Funnel-Analysis.pdf)
+- [Funnel Visualization](funnel-chart.png)
+
 ## Author
 Visvani Bhavanti Jyothi
