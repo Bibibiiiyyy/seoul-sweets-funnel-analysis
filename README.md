@@ -27,6 +27,11 @@ This project analyzes customer behavior in the Seoul Sweets online store to iden
 5. Funnel visualization
 6. Insights and recommendations
 
+
+## Funnel Visualization
+
+![Seoul Sweets Customer Journey Funnel](funnel-chart.png)
+
 ## Key Findings
 
 | Stage | Total Users | Conversion Rate | Drop-off Rate |
